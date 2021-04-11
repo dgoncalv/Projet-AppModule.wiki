@@ -123,20 +123,19 @@ Dans la logique d'une méthodologie Scrum, le projet est découpé en sous-proje
 ### 1 - Product Vision Board
 
 Le Product Vision Board est une étude d'opportunités qui fait émerger les besoins et objectifs. Son élaboration par tous les membres de l'équipe permet d'aligner la vision et la direction de chacun sur le produit. Ainsi, le développeur saura être autonome tout en délivrant un travail cohérent avec celui des autres.
-
-![product_vision_board](./ressources/Vision.PNG)
+![Product_Vision_Board](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/Vision.PNG)
 
 ### 2 - Persona
 
 Un persona désigne un utilisateur de référence représentant un groupe cible déterminé lors de l'élaboration d'un [Product Vision Board](https://forge.iut-larochelle.fr/llebrun/2020-2021-info2-pts-konji_kondo/-/wikis/Cahier-des-Charges/Cahier-des-Charges-%231#1-product-vision-board). On identifie donc 4 personas.
 
-![PersonaDDE](./ressources/DDE.PNG)
+![PersonaDDE](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/DDE.PNG)
 
-![PersonaRespModule](./ressources/Responsable.PNG)
+![PersonaRespModule](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/Responsable.PNG)
 
-![PersonaEnseignant](./ressources/Enseignant.PNG)
+![PersonaEnseignant](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/Enseignant.PNG)
 
-![PersonaEtudiant](./ressources/Etudiant.PNG)
+![PersonaEtudiant](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/Etudiant.PNG)
 
 ### 3 - Story Mapping
 
@@ -147,25 +146,25 @@ Les discussions permettent de mieux comprendre les attentes.
 
 #### Directeur des Etudes de Départements
 
-![StoryMappingDDE](./ressources/USDDE.PNG)
+![StoryMappingDDE](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/USDDE.PNG)
 
 #### Responsable de module
 
-![StoryMappingRespModule](./ressources/USResponsable.PNG)
+![StoryMappingRespModule](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/USResponsable.PNG)
 
 #### Enseignant/Intervenant
 
-![StoryMappingEnseignant](./ressources/USEnseignant.PNG)
+![StoryMappingEnseignant](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/USEnseignant.PNG)
 
 ## B - Etude
 
 ### 1 - Release 1
 
-![Release1](./ressources/iteration1.PNG)
+![Release1](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/iteration1.PNG)
 
 ## C - Conception
 
 ### Diagramme de conception
 
-![UMLconception](./ressources/Conception.PNG)
+![UMLconception](https://github.com/dgoncalv/Projet-AppModule/blob/main/Ressources/Conception.PNG)
 
